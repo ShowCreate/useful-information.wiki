@@ -5,7 +5,7 @@
 
 
 CREATE DATABASE openss_prj;  
-/----------------------------------------------------/
+/----------------------------------------------------/  
 CREATE TABLE jobs (  
   idx INT NOT NULL PRIMARY KEY AUTO_INCREMENT,  
   inc VARCHAR(255),  
@@ -18,7 +18,7 @@ CREATE TABLE jobs (
   domain VARCHAR(1000)  
 );
 
-/----------------------------------------------------/
+/----------------------------------------------------/  
 CREATE TABLE contests (  
   idx INT NOT NULL PRIMARY KEY AUTO_INCREMENT,  
   title VARCHAR(255) NOT NULL,  
