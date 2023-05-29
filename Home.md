@@ -42,10 +42,10 @@ pip install jsonify
 
 
 
-서버는 app.py 가 있는 폴더에서 python app.py 로 실행
 
 # 서버 실행화면
 ![image](https://github.com/ShowCreate/useful-information/assets/127657092/0cda27e8-c104-43b2-9bb4-6b0b1fe894f6)
+서버는 app.py 가 있는 폴더에서 python app.py 로 실행
 서버를 실행하면 위의 화면이 나오고 searching 버튼 클릭시 크로울러가 작동함
 
 # 크로울러 작동
