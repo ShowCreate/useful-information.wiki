@@ -22,7 +22,7 @@ CREATE TABLE jobs (
 CREATE TABLE contests (  
   idx INT NOT NULL PRIMARY KEY AUTO_INCREMENT,  
   title VARCHAR(255) NOT NULL,  
-  domain VARCHAR(255) NOT NULL,  
+  domain VARCHAR(1000) NOT NULL,  
   info TEXT,  
   date_first DATE,  
   date_last DATE,  
