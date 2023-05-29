@@ -57,6 +57,6 @@ pip install jsonify
 대회 및 공모전 정보가 생성되고 원하는 공모전 정보 클릭시 신청 홈페이지로 이동
 
 # 크로울러 작동 성공시 취업 정보 화면
-![image](https://github.com/ShowCreate/useful-information/assets/127657092/1a3b748a-17df-441f-b9b1-76f425ff90d6)
+![image](https://github.com/ShowCreate/useful-information/assets/127657092/a898d6aa-deaa-44f9-814a-7bf11fbbfac7)
 취업정보 및 모집 요강에 대한 정보가 보이고 클릭시 신청 홈페이지로 이동
 
